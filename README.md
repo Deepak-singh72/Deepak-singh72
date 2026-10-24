@@ -1,4 +1,4 @@
-# Hi, I'm Deepak Singh Pundir 👋
+# Hi, I'm Deepak Singh
 
 ### Senior Full Stack Developer | AI Engineer
 
