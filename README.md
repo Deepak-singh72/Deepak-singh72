@@ -28,4 +28,4 @@ Open to Senior Full-Stack, MERN and AI application roles · Notice period: immed
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/deepak-singh-tech) · dpundir72@gmail.com
+[Portfolio](https://deepak-portfolio-alpha-dun.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deepak-singh-tech) · dpundir72@gmail.com
